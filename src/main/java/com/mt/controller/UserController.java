@@ -7,7 +7,7 @@ import com.mt.entity.User;
 import com.mt.repository.UserRepository;
 
 @RestController
-@CrossOrigin(origins = "http://localhost:5173")
+//@CrossOrigin(origins = "http://localhost:5173")
 public class UserController {
 
     @Autowired

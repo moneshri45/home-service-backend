@@ -9,7 +9,7 @@ import com.mt.repository.ServiceRepository;
 import java.util.List;
 
 @RestController
-@CrossOrigin(origins = "http://localhost:5173")
+//@CrossOrigin(origins = "http://localhost:5173")
 public class ServiceController {
 
     @Autowired
